@@ -7,7 +7,7 @@
     "test": "vitest --run"
   },
   "dependencies": {
-    "solid-js": "^2.0.3"
+    "solid-js": "^2.0.4"
   },
   "devDependencies": {
     "@raviqqe/tsconfig": "^3.0.5",
