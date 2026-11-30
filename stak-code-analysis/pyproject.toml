@@ -5,7 +5,7 @@ requires-python = ">=3.14"
 dependencies = [
   "matplotlib>=3.11.2",
   "numpy>=2.5.5",
-  "polars>=2.1.0",
+  "polars>=2.2.0",
   "pyarrow>=26.0.1",
   "seaborn>=0.13.2",
 ]
