@@ -9,7 +9,7 @@ dependencies = []
 [dependency-groups]
 dev = [
     "pyrefly>=1.5.2",
-    "types-seaborn>=0.13.2.20261122",
+    "types-seaborn>=0.13.2.20261204",
 ]
 
 [tool.pyrefly]
