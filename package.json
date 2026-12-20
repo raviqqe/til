@@ -1,7 +1,7 @@
 {
   "name": "til",
   "scripts": {
-    "lint": "biome ci"
+    "lint": "biome ci --error-on-warnings"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.11",
