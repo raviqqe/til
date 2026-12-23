@@ -4,9 +4,6 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/dependabot.yaml': []
-    '.github/workflows/security.yaml':
-        - 'actions/checkout@v7.0.1'
-        - 'github/codeql-action@v4.39.7'
     '.github/workflows/test.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v7.1.0'
@@ -32,11 +29,6 @@ dependencies:
         commit: 'sha1-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
         owner_id: 44036562
         repo_id: 189476904
-    'github/codeql-action@v4.39.7':
-        ref: 'v4.39.7'
-        commit: 'sha1-536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
-        owner_id: 9919
-        repo_id: 259445878
     'golangci/golangci-lint-action@v10.0.0':
         ref: 'v10.0.0'
         commit: 'sha1-7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6'
