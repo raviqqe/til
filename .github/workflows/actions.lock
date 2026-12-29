@@ -9,7 +9,7 @@ workflows:
         - 'actions/setup-go@v7.1.0'
         - 'actions/setup-node@v7.2.0'
         - 'golangci/golangci-lint-action@v10.0.0'
-        - 'homebrew/actions@2026.12.21.1'
+        - 'homebrew/actions@2026.12.28.1'
         - 'pnpm/action-setup@v6.1.1'
         - 'ruby/setup-ruby@v1.349.0'
         - 'streetsidesoftware/cspell-action@v10.0.0'
@@ -34,9 +34,9 @@ dependencies:
         commit: 'sha1-7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6'
         owner_id: 35628013
         repo_id: 232539879
-    'homebrew/actions@2026.12.21.1':
-        ref: '2026.12.21.1'
-        commit: 'sha1-adc387859055a3361ce97cd8b835d79563269a3f'
+    'homebrew/actions@2026.12.28.1':
+        ref: '2026.12.28.1'
+        commit: 'sha1-8cb84bb24421587dec8b6428eaff69339e71b29c'
         owner_id: 1503512
         repo_id: 202511568
     'pnpm/action-setup@v6.1.1':
